@@ -1,15 +1,15 @@
 # 🌍 Urban Heat Intelligence Engine
 
-> **An AI & Machine Learning powered Smart City platform that detects Urban Heat Islands (UHIs), classifies heat-risk zones using K-Means Clustering, analyzes environmental data, and generates intelligent mitigation strategies for sustainable urban planning and climate resilience.**
+> **An AI- and Machine Learning-powered Smart City platform that detects Urban Heat Islands (UHIs), classifies heat-risk zones using the K-Means clustering algorithm, analyzes environmental and climate data, and generates intelligent mitigation strategies to support sustainable urban planning and climate resilience.**
 
-![Python](https://img.shields.io/badge/Python-3.12-blue?style=for-the-badge&logo=python)
-![Django](https://img.shields.io/badge/Django-REST-092E20?style=for-the-badge&logo=django)
-![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
-![Machine Learning](https://img.shields.io/badge/Machine-Learning-orange?style=for-the-badge)
-![Google Gemini](https://img.shields.io/badge/Google-Gemini-4285F4?style=for-the-badge&logo=google)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
-![License](https://img.shields.io/badge/License-Academic-green?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)
+![Django](https://img.shields.io/badge/Django-Backend-green.svg)
+![React](https://img.shields.io/badge/React-Frontend-61DAFB.svg)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-K--Means-orange.svg)
+![Google Gemini](https://img.shields.io/badge/AI-Google%20Gemini-red.svg)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1.svg)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 ---
 
@@ -17,54 +17,169 @@
 
 Urban Heat Islands (UHIs) are urban regions that experience significantly higher temperatures than surrounding rural areas due to dense infrastructure, reduced vegetation, human activities, and climate change.
 
-The **Urban Heat Intelligence Engine** is an AI-powered Smart City platform that combines **Machine Learning**, **Artificial Intelligence**, and **Environmental Analytics** to identify urban heat hotspots, classify heat-risk zones, and generate intelligent mitigation strategies.
+The **Urban Heat Intelligence Engine** is an intelligent decision-support platform that combines **Machine Learning**, **Artificial Intelligence**, **Geospatial Analytics**, and **Environmental Data** to identify urban heat hotspots, classify heat-risk zones, and generate actionable mitigation strategies.
 
-The platform uses **K-Means Clustering** to classify urban regions into different heat-risk categories and integrates **Google Gemini AI** to produce comprehensive environmental analyses and recommendations.
+The system leverages the **K-Means Clustering algorithm** to automatically group urban regions into different heat-risk categories and integrates **Google Gemini AI** to produce comprehensive environmental analyses and recommendations. To ensure uninterrupted service, the platform also incorporates a rule-based fallback engine that automatically takes over whenever the AI service becomes unavailable.
 
-To ensure uninterrupted analysis, the platform also includes a **Rule-Based Expert Engine** that automatically takes over whenever the AI service becomes unavailable.
+Designed for **Urban Planners**, **Government Authorities**, **Researchers**, and **Smart City Initiatives**, the platform enables data-driven decision-making for sustainable and climate-resilient urban development.
 
 ---
 
 # 🎯 Objectives
 
-- 🌡 Detect Urban Heat Island hotspots
-- 🧠 Classify urban regions using Machine Learning
-- 📈 Analyze historical and real-time climate data
-- 🤖 Generate AI-powered mitigation strategies
-- 🏙 Assist sustainable urban planning
-- 📄 Generate professional analytical reports
-- 📊 Provide interactive data visualization
+- Detect Urban Heat Island hotspots
+- Classify urban regions using Machine Learning
+- Analyze historical and real-time climate data
+- Generate AI-powered mitigation recommendations
+- Assist sustainable urban planning
+- Produce professional analytical reports
+- Provide an interactive dashboard for visualization
 
 ---
 
-# ✨ Features
+# ✨ Key Features
 
-- 🤖 AI-powered Environmental Analysis
-- 🧠 Machine Learning Heat Zone Classification
-- 🌡 Urban Heat Analytics
-- 📊 Interactive Dashboard
-- 📄 Professional PDF Report Generation
-- ⚡ Intelligent AI Fallback Engine
-- 📈 Historical Climate Analysis
-- 🗺 Heat Grid Visualization
-- 🏆 Area Ranking & Cluster Comparison
+## 🤖 AI-Powered Environmental Analysis
+
+Generate intelligent reports for every urban area including:
+
+- Root Cause Analysis
+- Heat Risk Assessment
+- Urban Planning Recommendations
+- Construction Recommendations
+- Lifestyle Recommendations
+- Heat Mitigation Strategies
+- Priority Classification
+
+Powered by **Google Gemini AI**.
 
 ---
 
-# 🧠 Machine Learning
+## 🧠 Machine Learning-Based Heat Zone Classification
 
-The platform utilizes **Scikit-Learn's K-Means Clustering** algorithm to classify urban regions into different heat-risk categories.
+The platform utilizes the **K-Means Clustering Algorithm** (Scikit-Learn) to automatically classify urban regions into heat-risk clusters.
 
-## Heat Risk Categories
+### Heat Risk Categories
 
 - 🟢 Low Risk
 - 🟡 Moderate Risk
 - 🟠 High Risk
 - 🔴 Critical Risk
 
-## Machine Learning Workflow
+The clustering process groups regions with similar environmental characteristics without requiring pre-labeled training data.
 
-```text
+---
+
+## 🌡 Urban Heat Analytics
+
+- Historical Climate Analysis
+- Temperature Trends
+- Heat Distribution
+- Environmental Metrics
+- Heat Grid Visualization
+- Cluster Comparison
+- Area Ranking
+
+---
+
+## 📊 Interactive Dashboard
+
+The dashboard provides:
+
+- Live Heat Grid
+- Heat Risk Indicators
+- Cluster Charts
+- Historical Climate Graphs
+- Temperature Trends
+- AI Analysis Panel
+- Environmental Statistics
+
+---
+
+## 📄 Professional PDF Reports
+
+Generate reports for:
+
+### Area Reports
+
+- Environmental Summary
+- AI Analysis
+- Heat Risk
+- Root Causes
+- Recommendations
+
+### City Reports
+
+- Overall Heat Analysis
+- Area Rankings
+- Cluster Statistics
+- Comparative Analysis
+
+Generated using **ReportLab**.
+
+---
+
+## ⚡ Intelligent AI Fallback System
+
+The application includes a resilient hybrid architecture.
+
+```
+Area Selected
+        │
+        ▼
+ Google Gemini AI
+        │
+   ┌────┴────┐
+   │         │
+Success   API Failure
+   │         │
+   ▼         ▼
+ AI Report  Cooldown Activated
+              │
+              ▼
+      Rule-Based Expert Engine
+              │
+              ▼
+     Analysis Continues
+```
+
+This ensures uninterrupted analysis even during AI quota exhaustion or service failures.
+
+---
+
+# 🏗 System Architecture
+
+```
+                Open-Meteo API
+                      │
+                      ▼
+            Environmental Data
+                      │
+                      ▼
+            Django REST Backend
+                      │
+      ┌───────────────┴───────────────┐
+      │                               │
+      ▼                               ▼
+ Machine Learning              AI Analysis Engine
+ (K-Means Clustering)         (Google Gemini)
+      │                               │
+      └───────────────┬───────────────┘
+                      ▼
+             Rule-Based Expert Engine
+                      │
+                      ▼
+               PostgreSQL Database
+                      │
+                      ▼
+         React + TypeScript Dashboard
+```
+
+---
+
+# 🧠 Machine Learning Workflow
+
+```
 Climate Data Collection
           │
           ▼
@@ -88,107 +203,30 @@ AI Recommendation Generation
 
 ---
 
-# 🤖 AI Recommendation Engine
-
-For every selected area, the platform generates:
-
-- Root Cause Analysis
-- Heat Risk Assessment
-- Environmental Analysis
-- Urban Planning Recommendations
-- Construction Recommendations
-- Lifestyle Recommendations
-- Heat Mitigation Strategies
-- Priority Classification
-
-Powered by **Google Gemini AI**.
-
----
-
-# ⚡ Intelligent AI Fallback Engine
+# 🤖 AI Workflow
 
 ```
-Area Selected
-      │
-      ▼
- Google Gemini AI
-      │
- ┌────┴────┐
- │         │
-Success  API Failure
- │         │
- ▼         ▼
-AI Report Rule Engine
-      │
-      ▼
-Analysis Continues
+User Selects Area
+        │
+        ▼
+Collect Climate Data
+        │
+        ▼
+Google Gemini AI
+        │
+   ┌────┴────┐
+   │         │
+Success   Quota Exceeded
+   │         │
+   ▼         ▼
+ AI Report  Rule Engine
+        │
+        ▼
+Generate Recommendations
+        │
+        ▼
+PDF Report
 ```
-
----
-
-# 🏗 System Architecture
-
-```text
-             Open-Meteo API
-                    │
-                    ▼
-          Environmental Data
-                    │
-                    ▼
-         Django REST Backend
-                    │
-      ┌─────────────┴─────────────┐
-      │                           │
-      ▼                           ▼
-Machine Learning          Google Gemini AI
-(K-Means Clustering)       Analysis Engine
-      │                           │
-      └─────────────┬─────────────┘
-                    ▼
-        Rule-Based Expert Engine
-                    │
-                    ▼
-          PostgreSQL Database
-                    │
-                    ▼
-      React + TypeScript Dashboard
-```
-
----
-
-# 📊 Dashboard Features
-
-- Live Heat Grid
-- Heat Risk Indicators
-- Cluster Visualization
-- Historical Temperature Trends
-- Environmental Statistics
-- AI Analysis Panel
-- Interactive Charts
-- Area Comparison
-
----
-
-# 📄 Professional Reports
-
-Generate comprehensive PDF reports including:
-
-### Area Reports
-
-- Heat Risk Score
-- Environmental Summary
-- AI Analysis
-- Root Cause Analysis
-- Recommendations
-
-### City Reports
-
-- Overall Heat Analysis
-- Area Rankings
-- Cluster Statistics
-- Comparative Analysis
-
-Generated using **ReportLab**.
 
 ---
 
@@ -218,7 +256,7 @@ Generated using **ReportLab**.
 
 - Google Gemini AI
 - Anthropic SDK
-- Rule-Based Expert Engine
+- Rule-Based Expert System
 
 ## Database
 
@@ -243,7 +281,7 @@ Generated using **ReportLab**.
 
 # 📂 Project Structure
 
-```text
+```
 urbanheat-intelligence-engine
 │
 ├── backend
@@ -254,8 +292,8 @@ urbanheat-intelligence-engine
 │   │   ├── pdf
 │   │   ├── migrations
 │   │   ├── models.py
-│   │   ├── serializers.py
 │   │   ├── services.py
+│   │   ├── serializers.py
 │   │   ├── views.py
 │   │   └── urls.py
 │   ├── manage.py
@@ -281,7 +319,6 @@ urbanheat-intelligence-engine
 
 ```bash
 git clone https://github.com/<your-username>/urbanheat-intelligence-engine.git
-
 cd urbanheat-intelligence-engine
 ```
 
@@ -295,7 +332,7 @@ python -m venv venv
 # Windows
 venv\Scripts\activate
 
-# Linux/macOS
+# Linux / macOS
 source venv/bin/activate
 
 pip install -r requirements.txt
@@ -333,7 +370,7 @@ http://localhost:5173
 
 # 🔑 Environment Variables
 
-Create a `.env` file inside the backend folder.
+Create a `.env` file inside the `backend` directory.
 
 ```env
 GEMINI_API_KEY=YOUR_GEMINI_API_KEY
@@ -346,30 +383,30 @@ DEBUG=True
 # 📡 API Endpoints
 
 | Endpoint | Description |
-|-----------|-------------|
-| `/api/data/` | Heat and Climate Data |
-| `/api/analysis/<area_id>/` | AI Analysis |
-| `/api/settings/` | System Settings |
-| `/api/report/` | Generate PDF Report |
+|----------|-------------|
+| `/api/data/` | Heat and climate data |
+| `/api/analysis/<area_id>/` | AI analysis for an area |
+| `/api/settings/` | System settings |
+| `/api/report/` | PDF report generation |
 
 ---
 
 # 🔮 Future Enhancements
 
-- 🛰 Satellite Imagery Integration
-- 🌐 IoT Weather Sensors
-- 📈 Predictive Heat Forecasting
-- 🏙 Multi-City Support
-- 📱 Mobile Application
-- 🗺 GIS Overlay Maps
-- 🔐 Authentication & Role-Based Access
-- 🔔 Real-Time Notifications
+- Satellite imagery integration
+- IoT weather sensor integration
+- Predictive heat forecasting
+- Multi-city support
+- Mobile application
+- GIS overlays
+- Authentication & role-based access
+- Real-time notifications
 
 ---
 
 # 👨‍💻 Contributors
 
-## Rajas Ghongade
+### Rajas Ghongade
 
 - Backend Development
 - Machine Learning Integration
@@ -378,13 +415,11 @@ DEBUG=True
 - API Development
 - Database Design
 
----
-
-## Rutuja Ghongade
+### Rutuja Ghongade
 
 - Frontend Development
 - UI/UX Design
-- Dashboard Development
+- Dashboard Implementation
 - Data Visualization
 - User Experience
 
@@ -392,7 +427,7 @@ DEBUG=True
 
 # 📄 License
 
-This project was developed for **academic, research, and educational purposes.**
+This project was developed for academic, research, and educational purposes.
 
 ---
 
@@ -408,8 +443,4 @@ This project was developed for **academic, research, and educational purposes.**
 
 ---
 
-# ⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub!
-
-It helps others discover the project and motivates future development.
+## ⭐ If you like this project, consider giving it a Star!
