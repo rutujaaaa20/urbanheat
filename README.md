@@ -36,7 +36,7 @@ Screenshots below are stored in the repository's `Screenshots/` directory. Keep 
 
 ### Analytics
 
-![Analytics dashboard](Screenshots/Analytics_page.png)
+![Analytics dashboard](Screenshots/Analytics.png)
 
 ![Analytics - additional view](Screenshots/Analytics_page_2.png)
 
